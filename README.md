@@ -23,3 +23,16 @@ Capture and analyze network traffic using Wireshark to identify common protocols
 - Network Monitoring
 - Protocol Investigation
 - Cybersecurity Fundamentals
+## Screenshots
+
+### DNS Analysis
+![DNS Analysis](screenshots/dns-analysis.png)
+
+### TLS Analysis
+![TLS Analysis](screenshots/tls-analysis.png)
+
+### TCP Analysis
+![TCP Analysis](screenshots/tcp-analysis.png)
+
+### Overview Capture
+![Overview Capture](screenshots/overview-capture.png)
